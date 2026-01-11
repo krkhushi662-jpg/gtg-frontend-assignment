@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GTG Perfumes</title>
+
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+
+<header class="header">
+  <div class="logo">GTG</div>
+
+  <nav class="nav" id="navMenu">
+    <a href="#">Home</a>
+    <a href="#">Shop</a>
+    <a href="#">About</a>
+  </nav>
+
+  <div class="hamburger" id="hamburger">☰</div>
+</header>
+
+<main>
+  <!-- PRODUCT SECTION -->
+  <section class="product-section">
+
+    <!-- Gallery -->
+    <div class="gallery">
+      <button class="arrow left" onclick="prevImage()">‹</button>
+
+      <img id="mainImage" src="assets/images/img1.png" alt="GTG Perfume" loading="lazy" />
+
+      <button class="arrow right" onclick="nextImage()">›</button>
+
+      <!-- Dots -->
+      <div class="dots">
+        <span onclick="setImage(0)"></span>
+        <span onclick="setImage(1)"></span>
+        <span onclick="setImage(2)"></span>
+      </div>
+
+      <!-- Thumbnails -->
+      <div class="thumbnails">
+        <img src="assets/images/img1.png" onclick="setImage(0)" />
+        <img src="assets/images/img2.png" onclick="setImage(1)" />
+        <img src="assets/images/img3.png" onclick="setImage(2)" />
+      </div>
+    </div>
+
+    <!-- Product Options -->
+    <div class="product-options">
+      <h2>GTG Perfumes</h2>
+
+      <h4>Fragrance</h4>
+      <label><input type="radio" name="fragrance" value="citrus"> Citrus</label>
+      <label><input type="radio" name="fragrance" value="woody"> Woody</label>
+      <label><input type="radio" name="fragrance" value="floral"> Floral</label>
+
+      <h4>Purchase Type</h4>
+      <label><input type="radio" name="purchase" value="onetime"> One Time</label>
+      <label><input type="radio" name="purchase" value="single"> Single Subscription</label>
+      <label><input type="radio" name="purchase" value="double"> Double Subscription</label>
+
+      <div id="singleSub" class="subscription">
+        <p>Delivered once every month.</p>
+      </div>
+
+      <div id="doubleSub" class="subscription">
+        <p>Two perfumes delivered monthly.</p>
+      </div>
+
+      <a id="addToCart" href="#" class="btn">Add to Cart</a>
+    </div>
+  </section>
+
+  <!-- STATS -->
+  <section class="stats">
+    <div class="stat"><span data-target="84">0</span>%</div>
+    <div class="stat"><span data-target="78">0</span>%</div>
+    <div class="stat"><span data-target="89">0</span>%</div>
+  </section>
+
+  <!-- TABLE -->
+  <section class="comparison">
+    <table>
+      <thead>
+        <tr>
+          <th>Feature</th>
+          <th>GTG</th>
+          <th>Others</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Longevity</td>
+          <td>✔</td>
+          <td>✖</td>
+        </tr>
+        <tr>
+          <td>Price</td>
+          <td>✔</td>
+          <td>✖</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+</main>
+
+<script src="js/main.js" defer></script>
+<script src="js/slider.js" defer></script>
+<script src="js/product.js" defer></script>
+<script src="js/counter.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,30 @@
+@media (max-width: 768px) {
+  .product-section {
+    flex-direction: column;
+  }
+
+  .nav {
+    display: none;
+    flex-direction: column;
+    position: absolute;
+    right: 20px;
+    top: 64px;
+    background: white;
+    border: 1px solid #ddd;
+    padding: 16px;
+  }
+
+  .nav.active {
+    display: flex;
+  }
+
+  .hamburger {
+    display: block;
+  }
+
+  .stats {
+    flex-direction: column;
+    text-align: center;
+    gap: 24px;
+  }
+}
